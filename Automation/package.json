@@ -8,7 +8,14 @@
     "@types/node": "^25.6.0",
     "serve": "^14.2.6"
   },
-  "scripts": {},
+  "scripts": {
+    "stove:start": "node stove/server.cjs",
+    "stove:test": "playwright test -c playwright.stove.config.ts",
+    "stove:report": "playwright show-report stove-report",
+    "nexon:start": "node nexon-server.cjs",
+    "nexon:test": "playwright test -c playwright.config.ts",
+    "nexon:report": "playwright show-report"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/LB-Choi/QApf.git"

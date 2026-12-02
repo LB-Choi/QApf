@@ -14,7 +14,7 @@ export class MainPage {
 
     // 1. 페이지 접속 액션
     async goto() {
-        await this.page.goto('http://127.0.0.1:5500/Automation/public/index.html');
+        await this.page.goto('/');
     }
 
     // 2. 충전 버튼 클릭 액션

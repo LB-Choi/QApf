@@ -1,0 +1,15 @@
+[
+  {"id":"stovepay","name":"STOVE Pay","min":1000,"max":500000},
+  {"id":"bank","name":"내통장결제","min":1000,"max":500000},
+  {"id":"kakao","name":"카카오페이","min":1000,"max":500000},
+  {"id":"toss","name":"토스","min":5000,"max":500000},
+  {"id":"naver","name":"네이버페이","min":1000,"max":500000},
+  {"id":"payco","name":"페이코","min":1000,"max":500000},
+  {"id":"card","name":"신용카드","min":1000,"max":500000,"extra":true},
+  {"id":"phone","name":"휴대폰","min":1000,"max":50000,"extra":true},
+  {"id":"culture","name":"컬쳐랜드상품권","min":1000,"max":100000,"extra":true},
+  {"id":"transfer","name":"계좌이체","min":5000,"max":100000,"extra":true,"unavailable":true},
+  {"id":"easybank","name":"간편 계좌이체","min":5000,"max":100000,"extra":true},
+  {"id":"book","name":"도서상품권","min":1000,"max":100000,"extra":true},
+  {"id":"tmoney","name":"모바일티머니","min":1000,"max":50000,"extra":true}
+]

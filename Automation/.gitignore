@@ -6,3 +6,19 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+/stove-results/
+/stove-report/
+
+# Private source captures and account/session material
+/.private/
+/public/index_files/
+.env
+.env.*
+!.env.example
+**/storageState*.json
+**/storage-state*.json
+**/cookies*.json
+**/*.har
+**/.auth/
+**/auth-state*.json
+**/session-state*.json
